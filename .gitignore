@@ -3,3 +3,8 @@ Thumbs.db
 *.log
 node_modules/
 .env
+
+# secrets, tool output and system files
+.env.*
+*.pem
+!.env.example
